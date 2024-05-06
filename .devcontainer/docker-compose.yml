@@ -11,6 +11,8 @@ services:
     environment:
       - LANG=ja_JP.UTF-8
       - REDIS_URL=redis://hello-rails-redis:6379/0
+    ports:
+      - '3000:3000'
     networks:
       - db-network
       - redis-network
